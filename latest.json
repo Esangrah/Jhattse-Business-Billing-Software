@@ -1,11 +1,11 @@
 {
   "notes": "Jhattse Business",
-  "version": "2.5.59",
+  "version": "2.5.60",
   "pub_date": "2026-11-25T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://media.githubusercontent.com/media/Esangrah/Jhattse-Business-Billing-Software/master/Jhattse-Business_2.5.59_x64_en-US.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdmNmY2R2YjhiVjVOMUNITlkvYUdRcG9lb3ByOWpQc2lMYkNLZEFpN1NrTFVQN1l5WGtkZ3F6V3RxUngwcDdpdDN5YnR2Uys3Z2ZPQTNpQUNGZ3FuUzNOd2hDM2tmZGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjAwNzY1CWZpbGU6SmhhdHRzZS1CdXNpbmVzc18yLjUuNTlfeDY0X2VuLVVTLm1zaQpWM3VGcDFQVEY5SStqVDZJbTJ2UGY0TUVJcnNkUFdoTWtVSEFOQjB5bS93QzJNRjdsWHZUZUJqYk5teityajdwcnRpS0I1WGRUejlWYWtyN3lBS0RDUT09Cg=="
+      "url": "https://media.githubusercontent.com/media/Esangrah/Jhattse-Business-Billing-Software/master/Jhattse-Business_2.5.60_x64_en-US.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdmNmY2R2YjhiVjNTNndPckorcU9xT2RYcXlNaU9ucEhNeXpFY1hWZy95Zyt4WnlWazg5VCtvRGsxM0FFSzhRckFjajZvOXBONHZVaXBRNUZqclF0MHd3UmthaGl6WVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE2NDA2CWZpbGU6SmhhdHRzZS1CdXNpbmVzc18yLjUuNjBfeDY0X2VuLVVTLm1zaQpCZEJUVTNybUx2UkJ4bUVDMmVETi9SUXBENDNMMjdwYllZd2tJcGlxYSs4MERHSi9YTUx5WG80amFkVkxBcGtYelhPRXB5TytyZDNUZ1dKakQveFVEUT09Cg=="
     }
   }
 }
