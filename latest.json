@@ -1,11 +1,11 @@
 {
   "notes": "PMS Cloud",
-  "version": "2.5.58",
-  "pub_date": "2026-11-20T00:00:00Z",
+  "version": "2.5.61",
+  "pub_date": "2026-12-17T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://media.githubusercontent.com/media/Esangrah/Jhattse-Business-Billing-Software/PMS-Cloud/PMS-Cloud_2.5.58_x64_en-US.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdmNmY2R2YjhiVjNLZE1qbU80amVuTTkyemJtMDAzSmJaQWhGN0JoZ1ZKRzA1Rkg5OE5DdHFmVlo5Zmc4RmFGWW5Sd0liZm93VTNYek9mS2JFSGVneVVsQTlMUVBJZUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTcwNDcwCWZpbGU6UE1TLUNsb3VkXzIuNS41OF94NjRfZW4tVVMubXNpCnEzK2NTaUUraVNtUFZnM2FsZG9WNEVYbCtnUXZOOFJWYTJLenltSkl0V3BBMWt4U0xyWEkxRUpFS0lqN0s5VkdIOXA1SjRTcUU2OHFxUloyV293S0J3PT0K"
+      "url": "https://media.githubusercontent.com/media/Esangrah/Jhattse-Business-Billing-Software/PMS-Cloud/PMS-Cloud_2.5.61_x64_en-US.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdmNmY2R2YjhiVjk4dW54Q0MxNDlWa1NWVDFpc2RHbk91UmFSUFg1ZXVFenNTcFZqUEIwcU9vblRXU1dBSDBaYXB2c3NLZ1I4bWpNY1NaakJ3NWZOQ1ZreDhFOUNmUGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk4ODk2CWZpbGU6UE1TLUNsb3VkXzIuNS42MV94NjRfZW4tVVMubXNpClJYTk9BdUQwaEk2U1Q3cC9iVHlCL3oxNU01YmliSVVDdkU4SERsc2JOemt0dWk5bWpDYTVSNWFyLzRwUGx5NmhmUExHV2VYbTd6SEZUNFlTOXNJS0JnPT0K"
     }
   }
 }
