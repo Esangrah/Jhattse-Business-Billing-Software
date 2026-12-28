@@ -28,7 +28,7 @@ if errorlevel 1 (
 
 
 :: Set paths for the installer files and target directories
-SET "MSI_PATH=Jhattse-Business_2.5.35_x64_en-US.msi"
+SET "MSI_PATH=Jhattse-Business_2.5.63_x64_en-US.msi"
 SET "EXE_PATH=template-server.exe"
 SET "PDF_EXE_PATH=SumatraPDF-3.6.1-32.exe"
 SET "NSSM_PATH=nssm.exe"
